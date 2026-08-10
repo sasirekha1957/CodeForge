@@ -1,0 +1,212 @@
+/* ===========================
+   ABOUT PAGE
+=========================== */
+
+.about-page{
+    width:100%;
+    min-height:100vh;
+    padding:40px;
+    background:#F5F7FA;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.about-header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.about-header h1{
+    color:#1E3A5F;
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.about-header p{
+    color:#6B7280;
+    font-size:17px;
+}
+
+/* ===========================
+   COMMON CARD
+=========================== */
+
+.about-card{
+    background:#FFFFFF;
+    border-radius:12px;
+    padding:25px;
+    margin-bottom:30px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.about-card h2{
+    color:#1E3A5F;
+    margin-bottom:20px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:25px;
+}
+
+.about-card p{
+    color:#555;
+    line-height:1.8;
+    font-size:16px;
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+    margin-bottom:30px;
+}
+
+/* ===========================
+   LIST
+=========================== */
+
+.about-card ul{
+    padding-left:20px;
+}
+
+.about-card ul li{
+    margin-bottom:12px;
+    color:#444;
+    font-size:16px;
+}
+
+.about-card ol{
+    padding-left:25px;
+}
+
+.about-card ol li{
+    margin-bottom:12px;
+    color:#444;
+    line-height:1.7;
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+    margin-top:20px;
+}
+
+.feature-grid div{
+    background:#F8FAFC;
+    border-left:5px solid #1E3A5F;
+    padding:18px;
+    border-radius:8px;
+    font-weight:500;
+    color:#333;
+    transition:.3s;
+}
+
+.feature-grid div:hover{
+    transform:translateY(-4px);
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* ===========================
+   TECHNOLOGY
+=========================== */
+
+.tech-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.tech-box{
+    background:#F8FAFC;
+    border-radius:10px;
+    text-align:center;
+    padding:25px;
+    transition:.3s;
+}
+
+.tech-box:hover{
+    transform:translateY(-5px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.tech-icon{
+    font-size:40px;
+    color:#1E3A5F;
+    margin-bottom:15px;
+}
+
+.tech-box h3{
+    color:#1E3A5F;
+    margin-bottom:15px;
+}
+
+.tech-box p{
+    margin:8px 0;
+    color:#555;
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+.info-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+.info-table td{
+    border:1px solid #E5E7EB;
+    padding:15px;
+    font-size:16px;
+}
+
+.info-table td:first-child{
+    width:220px;
+    background:#F8FAFC;
+    color:#1E3A5F;
+    font-weight:600;
+}
+
+.info-table td:last-child{
+    color:#555;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    .about-page{
+        padding:20px;
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .feature-grid{
+        grid-template-columns:1fr;
+    }
+
+    .tech-grid{
+        grid-template-columns:1fr;
+    }
+
+    .about-header h1{
+        font-size:30px;
+    }
+
+}

@@ -1,0 +1,120 @@
+/* ==========================
+   FAQ PAGE
+========================== */
+
+.faq-page{
+    min-height:100vh;
+    background:#F5F7FA;
+    padding:40px;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.faq-header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.faq-header h1{
+    color:#1E3A5F;
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.faq-header p{
+    color:#666;
+    font-size:17px;
+}
+
+/* ==========================
+   FAQ CONTAINER
+========================== */
+
+.faq-container{
+    width:80%;
+    margin:0 auto;
+}
+
+/* ==========================
+   FAQ ITEM
+========================== */
+
+.faq-item{
+    background:#FFFFFF;
+    border-radius:10px;
+    margin-bottom:18px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+    overflow:hidden;
+    transition:.3s;
+}
+
+.faq-item:hover{
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+}
+
+/* ==========================
+   QUESTION
+========================== */
+
+.faq-question{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 25px;
+    cursor:pointer;
+    user-select:none;
+}
+
+.faq-question h3{
+    color:#1E3A5F;
+    font-size:19px;
+    margin:0;
+}
+
+.faq-question svg{
+    color:#1E3A5F;
+    font-size:18px;
+}
+
+/* ==========================
+   ANSWER
+========================== */
+
+.faq-answer{
+    padding:20px 25px;
+    border-top:1px solid #E5E7EB;
+    background:#FAFBFC;
+}
+
+.faq-answer p{
+    color:#555;
+    line-height:1.8;
+    font-size:16px;
+    margin:0;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .faq-page{
+        padding:20px;
+    }
+
+    .faq-container{
+        width:100%;
+    }
+
+    .faq-header h1{
+        font-size:30px;
+    }
+
+    .faq-question h3{
+        font-size:17px;
+    }
+
+}
